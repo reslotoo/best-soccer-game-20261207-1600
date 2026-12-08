@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>ASHFALL CUP — volcano-ash 3v3 soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #12060c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { position: relative; }
+  canvas { display: block; width: min(1280px, 100vw); height: auto; background: #12060c; }
+  #help { position: absolute; left: 0; right: 0; bottom: -28px; text-align: center;
+    color: rgba(255,255,255,0.55); font: 12px sans-serif; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="help">ASHFALL CUP — WASD move · J pass · K shoot (hold, curl with A/D) · L through-ball · U chip · X tackle · Esc pause</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
